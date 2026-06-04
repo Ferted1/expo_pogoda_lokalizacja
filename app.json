@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Pogoda tu i teraz",
+    "slug": "pogoda-tu-i-teraz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
